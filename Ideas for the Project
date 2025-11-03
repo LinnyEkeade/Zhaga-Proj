@@ -381,7 +381,11 @@ Achte auf Belüftung und Schutz gegen Kondensation (z. B. Gore-Tex-Membran).
 * Firmware-Update über BLE/Wi-Fi
 
 ---
-
-Möchtest du, dass ich dir das **Blockschaltbild als echte Grafik (Diagramm)** zeichne (z. B. für eine Präsentation oder Dokumentation)?
-Dann kann ich dir eine saubere technische Zeichnung im SVG/PNG-Format erzeugen.
+| Schritt | Aufgabe                                                 
+| ------- | ------------------------------------------------------- 
+| 1       | Dev-Board mit Zhaga-Versorgung verbinden (12 V → 3.3 V) 
+| 2       | Sensor per I²C anschließen                              
+| 3       | SD-Karten-Slot über SPI verbinden                       
+| 4       | Daten per Code auf SD speichern                         
+| 5       | (Optional) Kommunikation über DALI-2 / WLAN etc.     
 
