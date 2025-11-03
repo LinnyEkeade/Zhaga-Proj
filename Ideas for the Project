@@ -373,6 +373,14 @@ Achte auf Belüftung und Schutz gegen Kondensation (z. B. Gore-Tex-Membran).
 
 ---
 
+| Component        | Housing / Mounting                                             |
+| ---------------- | -------------------------------------------------------------- |
+| ESP32 DevKit C1  | Small IP65–IP66 enclosure with cable glands                    |
+| BME680 Sensor    | Exposed, mounted on a short extension/arm                      |
+| Power / Antennas | Inside the enclosure, with proper sealing                      |
+| Ventilation      | Optional Gore-Tex membrane for pressure equalization if needed |
+
+
 ## 🔍 **Optional: Erweiterungen**
 
 * Real-Time-Clock (RTC) für Zeitstempel
